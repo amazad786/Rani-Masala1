@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@100..900&family=Space+Grotesk:wght@300..700&display=swap');
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+
+  --color-primary: #C5A059; /* Muted Gold */
+  --color-accent: #B33F33;  /* Deep Spice Red */
+  --color-bg-dark: #0D0D0D; 
+  --color-text-main: #E0D8D0;
+  --color-natural: #151515; /* Dark surface */
+}
+
+@layer base {
+  body {
+    @apply bg-bg-dark text-text-main font-sans antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+.glass-morphism {
+  @apply bg-white/5 backdrop-blur-md border border-white/10;
+}
+
+.spice-gradient {
+  background: linear-gradient(135deg, #0D0D0D 0%, #1A0F0A 100%);
+}
+
+.gold-border {
+  @apply border border-primary/20;
+}
+
+.grain-overlay {
+  @apply absolute inset-0 pointer-events-none opacity-[0.03];
+  background-image: url('https://www.transparenttextures.com/patterns/stardust.png');
+}
